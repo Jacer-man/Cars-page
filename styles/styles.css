@@ -1,0 +1,85 @@
+body{
+    background-color:black;
+    color:blue
+}
+
+h1{
+    font-size: 100px;
+    color:blueviolet;
+    text-align: center;
+}
+
+h2{
+    Color:red;
+    text-decoration:underline;
+    font-style:italic;
+    font-weight:bold;
+}
+
+p{
+    font-size: 25px;
+}
+
+#pinker{
+    color:pink
+}
+.pretty{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+.common {
+    background-color: rgb(29, 27, 30);
+    border: 2px solid white;
+    position: absolute;
+}
+
+.left{
+    top: 115px;
+    left: 15px;
+    width: 100px;
+    bottom: 40px;
+}
+
+.main {
+    top: 115px;
+    left: 130px;
+    width: 140px;
+    bottom: 40px;
+
+}
+
+.right {
+    top: 115px;
+    right: 25px;
+    width: 100px;
+    height: 250px;
+}
+
+
+.footer { 
+Bottom: 20px;
+height: 45px;
+left: 500px;
+right: 25;
+position: fixed;
+background-color: rgb(39, 132, 214);
+    border: 2px solid white;
+
+}
+
+.header{ 
+    z-index: 10;
+}
+
+
+.space {
+    top: 300px;
+    right: 100px;
+    width: 100px;
+    height: 250px;
+}
+
+.redtext { 
+    color:red
+}
